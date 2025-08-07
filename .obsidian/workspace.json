@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "524fa4fc23c7de27",
+    "type": "split",
+    "children": [
+      {
+        "id": "e86cba00b0930ce1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7fa33a733f579bab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CORE components/CORE/Plugin Manager.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Plugin Manager"
+            }
+          },
+          {
+            "id": "f81f2c30ab3f4839",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CORE components/Plugin system/Callback Plugins/Unstable Callback Plugins.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Unstable Callback Plugins"
+            }
+          },
+          {
+            "id": "48bf1ad7b6bca670",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CORE components/CORE/Plugin Manager.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Plugin Manager"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "05928e2f5c3c4ee3",
+    "type": "split",
+    "children": [
+      {
+        "id": "29e4c7bde2e807a8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "78850009e9d3683b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "86f23f2619c94492",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3eb62283a9358aea",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0efa6100c0840057",
+    "type": "split",
+    "children": [
+      {
+        "id": "7d03e4b4632c251d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc30764a41030662",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "CORE components/CORE/CORE.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for CORE"
+            }
+          },
+          {
+            "id": "9074265e12d1353f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "CORE components/CORE/CORE.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from CORE"
+            }
+          },
+          {
+            "id": "fbcb35986ffed24d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dfc82ca3842f212a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "CORE components/Plugin system/Callback Plugins/Unstable Callback Plugins.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Unstable Callback Plugins"
+            }
+          },
+          {
+            "id": "a7a95bafa95c43c5",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 424.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
+    }
+  },
+  "active": "a7a95bafa95c43c5",
+  "lastOpenFiles": [
+    "CORE components/Plugin system/Plugins.md",
+    "CORE components/Plugin system/Callback Plugins/Unstable Callback Plugins.md",
+    "CORE components/Plugin system/Callback Plugins",
+    "CORE components/Plugin system/Unstable Plugins.md",
+    "CORE components/CORE/CORE.md",
+    "CORE components/CORE/System.md",
+    "CORE components/What is the CORE?.md",
+    "README.md",
+    "CORE components/CORE/Message Bus.md",
+    "CORE components/CORE/Plugin Manager.md",
+    "CORE components/Renderer/Renderer.md",
+    "CORE components/CORE",
+    "CORE components/UI/UI.md",
+    "CORE components/Debugger/Debugger.md",
+    "CORE components/Debugger",
+    "CORE components/UI",
+    "CORE components/Renderer",
+    "CORE components/Plugin system",
+    "General Information.md",
+    "CORE components",
+    "Welcome.md"
+  ]
+}
