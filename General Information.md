@@ -19,3 +19,9 @@
 	- Some plugins may require the recompilation of Lunatic-Core.
 - The CORE utilizes the `tokio` asynchronous runtime.
 - For other specifications of the other components, go take a look at the individual docs for them.
+
+## General coding principles
+
+- Comment `unsafe` blocks as much as possible
+- Run clippy before pushing as much as possible
+	- Use `#[expect(...)]` if you absolutely need to.
