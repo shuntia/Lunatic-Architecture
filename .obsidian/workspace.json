@@ -213,6 +213,7 @@
   "active": "f81f2c30ab3f4839",
   "lastOpenFiles": [
     "CORE components/Plugin system/Callback Plugins/Unstable Callback Plugins.md",
+    "General Information.md",
     "CORE components/Plugin system/Plugins.md",
     "CORE components/Plugin system/Callback Plugins",
     "CORE components/Plugin system/Unstable Plugins.md",
@@ -230,7 +231,6 @@
     "CORE components/UI",
     "CORE components/Renderer",
     "CORE components/Plugin system",
-    "General Information.md",
     "CORE components",
     "Welcome.md"
   ]

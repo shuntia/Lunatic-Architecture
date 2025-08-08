@@ -14,7 +14,7 @@
 ## General Specifications
 
 - The CORE is written in pure Rust.
-- Plugins can be written in any language that can expose C ABIs and can call C functions.
+- Plugins can be written in any  language that can expose C ABIs and can call C functions.
 - Any component can be completely replaced except for CORE.
 	- Some plugins may require the recompilation of Lunatic-Core.
 - The CORE utilizes the `tokio` asynchronous runtime.
@@ -25,3 +25,10 @@
 - Comment `unsafe` blocks as much as possible
 - Run clippy before pushing as much as possible
 	- Use `#[expect(...)]` if you absolutely need to.
+
+
+## Roadmap
+
+- Make it easy to develop plugins by separating Lunatic-Core and Lunatic-Lib.
+- Implement WASM runtime by perhaps utilizing https://extism.org/
+- 
